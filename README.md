@@ -164,6 +164,16 @@ This lab demonstrates practical skills relevant to L1 Support, Monitoring and Ju
 - Log inspection and troubleshooting.
 - Basic incident detection and recovery.
 - Docker-based service management.
+## Screenshots
+
+### Grafana Monitoring Dashboard
+![Grafana Dashboard](screenshots/grafana-dashboard.png)
+
+### Prometheus Targets
+![Prometheus Targets](screenshots/prometheus-targets.png)
+
+### Docker Containers
+![Docker Containers](screenshots/docker-containers.png)
 
 ## Project Status
 
